@@ -22,6 +22,7 @@
 - [lucas](https://github.com/Luc-as)
 - [Xephyronix](https://github.com/Xephyronix)
 - [Anurag]<--
+- Nguyen Minh Truong - MSSV 221123
 - [Chris Emmah](https://github.com/christhestormborn/first-contributions.git)
 - [Abhik](https://github.com/AO811)
 - [Ekak Basu](https://github.com/ebro125)
